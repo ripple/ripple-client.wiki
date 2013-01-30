@@ -1,1 +1,1 @@
-Welcome to the ripple-client wiki!
+Wiki is hosted at [https://ripple.com/help/](https://ripple.com/help/)
