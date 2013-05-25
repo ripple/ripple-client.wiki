@@ -1,3 +1,3 @@
 Welcome to the ripple client wiki!
 
-Before reporting bugs, please read [this](https://github.com/rippleFoundation/ripple-client/wiki/Reporting-bugs:-the-right-way)
+* [Contributing to ripple client](https://github.com/rippleFoundation/ripple-client/wiki/Contributing-to-ripple-client)
