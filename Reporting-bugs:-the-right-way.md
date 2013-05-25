@@ -1,1 +1,0 @@
-When reporting issues related to your accounts, please don't forget to add your account address.
