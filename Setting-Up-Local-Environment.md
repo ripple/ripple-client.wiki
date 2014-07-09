@@ -12,9 +12,9 @@
         $ cd ripple-client
         $ npm install
 
-4. Create a new config.js file by copying the config-example.js in the same directory.
+4. Create a new config.js file and copy/paste from config-example.js into the same directory, located under 'src/js'.
 
-5. Likewise, create a new config.json file by copying config-example.json in the same directory.
+5. Likewise, create a new config.json file by copying config-example.json in the same directory, located under the repo root directory.
 
 ### Build
 Run the following command to build the client.
