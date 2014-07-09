@@ -52,7 +52,7 @@ If there is a line below with a Directory tag containing a path, replace that pa
 
 For example, on Mac it should look like this:
 
-&lt;Directory "/location/of/ripple-client/build/bundle/web"&lt; or &lt;Directory /&lt;
+&lt;Directory "/location/of/ripple-client/build/bundle/web"&gt; or &lt;Directory /&gt;
 
 5. In `ripple-client/src/js/config.js`, make sure you change the 'domain' under Options to `staging.ripple.com`.
 
