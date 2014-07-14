@@ -1,1 +1,1 @@
-Welcome to the ripple client wiki!
+Welcome to the Ripple Trade client wiki!
