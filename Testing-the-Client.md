@@ -17,8 +17,8 @@ Protractor is an end-to-end test framework for AngularJS applications. Protracto
 ## Setting up Protractor
 Protractor requires a webdriver (selenium) server to function.
 
-    npm install -g protractor
-    webdriver-manager update
+    sudo npm install -g protractor
+    sudo webdriver-manager update
     webdriver-manager start
 
 Copy the `protractor.conf-example.js` to `protractor.conf.js` assign your testing variables, and run `grunt mochaProtractor` to start the test.
