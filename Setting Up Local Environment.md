@@ -43,8 +43,6 @@ If you can't find your hosts file, please refer to this [wiki](https://en.wikipe
 
 #### Nodejs
 
-_The nodejs server is NOT currently in the develop branch. It will be available once pull request [#1479](https://github.com/ripple/ripple-client/pull/1479) has been merged_
-
 There is a node.js server available, for development only, which you may use instead of apache. It simply serves the static files from build/bundle/web. Run it with the 'devserver' grunt task, i.e. `grunt devserver`.
 
 #### Apache
