@@ -32,7 +32,7 @@ If you want to watch for changes and have the client rebuild for index_debug.htm
 
 - Find your root 'hosts' file.
 
-For Mac, this is usually located at ~/private/etc/hosts.
+For Mac, this is usually located at /private/etc/hosts.
 For Windows, this is usually located at ~\%SystemRoot%\system32\drivers\etc\hosts
 
 If you can't find your hosts file, please refer to this [wiki](https://en.wikipedia.org/wiki/Hosts_file#Location_in_the_file_system).
