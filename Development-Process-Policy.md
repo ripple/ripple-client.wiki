@@ -51,7 +51,11 @@ Typical commit types:
 [DOC] 		- add documentation
 [TASK] 	- task that matches none of the above
 
-Another optional prefix will be to specify the part of the code the change touches. Examples: “Auth”, “Send”, “Trade”...
+2nd prefix: Specify the part of the code the change touches. Examples: “Auth”, “Send”, “Trade”...
+
+3rd prefix: If it relates to a JIRA task, put the JIRA task number next.
+
+Example: "[FIX] Register: RT-1000 fix bug in registration flow"
 
 First line should be a title. The title should be short (50 chars or less) and be a summary of the change.
 Followed by a more detailed explanatory text, if necessary. Wrap it to about 72 characters or so.
