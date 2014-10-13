@@ -1,4 +1,4 @@
-Example commit message: Example: "[FIX] Register: RT-1000 fix bug in registration flow"
+**Example commit message: Example: "[FIX] Register: RT-1000 fix bug in registration flow"**
 
 ## Prefix 1
 Typical commit types:
