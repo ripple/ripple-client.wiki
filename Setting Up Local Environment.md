@@ -4,9 +4,11 @@
 
 2. Install [Grunt](http://gruntjs.com). If you installed npm properly, you can run the following command in your Terminal. You may need to prefix this command with 'sudo'.
 
-        $ npm install -g grunt-cli       
-
-3. Install [Git](http://git-scm.com/download) and then clone the Ripple Trade client repo and run npm install.
+        $ npm install -g grunt-cli 
+3. Install bower
+    
+        $ npm npm install -g bower 
+4. Install [Git](http://git-scm.com/download) and then clone the Ripple Trade client repo and run npm install.
 
         $ git clone https://github.com/ripple/ripple-client ./ripple-client
         $ cd ripple-client
