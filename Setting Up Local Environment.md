@@ -7,12 +7,13 @@
         $ npm install -g grunt-cli 
 3. Install bower
     
-        $ npm npm install -g bower 
+        $ npm install -g bower 
 4. Install [Git](http://git-scm.com/download) and then clone the Ripple Trade client repo and run npm install.
 
         $ git clone https://github.com/ripple/ripple-client ./ripple-client
         $ cd ripple-client
         $ npm install
+        $ npm bower install
 
 4. Create a new config.js file and copy/paste from config-example.js into the same directory, located under 'src/js'.
 
