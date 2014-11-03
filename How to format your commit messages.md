@@ -1,4 +1,4 @@
-**Example commit message: Example: "[FIX] Register: RT-1000 fix bug in registration flow"**
+**Example commit message: Example: "[FIX] Register: Fix bug in registration flow (RT-1000)"**
 
 ## Prefix 1
 Typical commit types:
@@ -9,10 +9,7 @@ Typical commit types:
 [TASK] 	- task that matches none of the above
 
 ## Prefix 2
-Specify the part of the code the change touches. Examples: “Auth”, “Send”, “Trade”...
-
-## 3rd prefix
-If it relates to a JIRA task, put the JIRA task number next.
+Specify the part of the code the change touches. Examples: “Auth”, “Send”, “Fund”, “Trade”...
 
 ## Description
 First line should be a title. The title should be short (50 chars or less) and be a summary of the change.
@@ -29,6 +26,9 @@ Have one like this:
 `Rename the iVars to remove the common prefix.`
 
 Which tells someone what applying the commit will do, rather than what you did.
+
+## Last prefix in parentheses
+If it relates to a JIRA task, put the JIRA task number in parentheses. This helps us track issues with their commits.
 
 Message length rules and formatting inspired by:
 - [http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
