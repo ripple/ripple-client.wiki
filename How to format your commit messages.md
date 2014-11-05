@@ -1,4 +1,4 @@
-**Example commit message: Example: "[FIX] Register: Fix bug in registration flow (RT-1000)"**
+**Example commit message: Example: "[TASK] Register: Add the secret key field (RT-1000)"**
 
 ## Prefix 1
 Typical commit types:
@@ -28,7 +28,7 @@ Have one like this:
 Which tells someone what applying the commit will do, rather than what you did.
 
 ## Last prefix in parentheses
-If it relates to a JIRA task, put the JIRA task number in parentheses. This helps us track issues with their commits.
+If it relates to a JIRA task, put the JIRA task number in parentheses in the end of the line. (ex. [TASK] Register: Add the secret key field (RT-1000)) This helps us track issues with their commits.
 
 Message length rules and formatting inspired by:
 - [http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
