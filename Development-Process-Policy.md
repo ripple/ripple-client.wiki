@@ -61,4 +61,4 @@ All code which is submitted will need to be reviewed before inclusion into the m
 
 #### UI changes
 
-Pull requests containing UI changes should include before/after screenshots for affected pages. 
+Pull requests containing UI changes should include before/after screenshots in a pull request message. 
