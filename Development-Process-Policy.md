@@ -40,7 +40,9 @@ A release includes the following:
 
 ## Code Submission Policy
 
-### Pull request messages
+### Pull requests
+
+#### Pull request messages
 
 Pull request titles should be a summary of the changes being made
 Every pull request needs to be prefixed (e.g. [FEATURE])
@@ -56,3 +58,7 @@ Minimum of 1 reviewer for fix/task/doc/test
 The code submission policy applies to all commits made a repository, regardless of author. Ideas from the BTCD Code Contribution Guidelines.
 
 All code which is submitted will need to be reviewed before inclusion into the master branches. This process is performed by the project maintainers and usually other committers who are interested in the area you are working in as well.
+
+#### UI changes
+
+Pull requests containing UI changes should include before/after screenshots for affected pages. 
