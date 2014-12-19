@@ -6,6 +6,7 @@ Welcome to the Ripple Trade client wiki!
 # Developing
 - [Development Process Policy](https://github.com/ripple/ripple-client/wiki/Development-Process-Policy)
 - [Javascript Style Guide](https://github.com/ripple/ripple-client/wiki/Javascript-Style-Guide)
+- [User Blob](https://github.com/ripple/ripple-client/wiki/User-Blob)
 
 # UI
 - [Buttons and notifications visual styles](https://github.com/ripple/ripple-client/wiki/Buttons-and-notifications-visual-styles)
